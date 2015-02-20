@@ -65,7 +65,7 @@ XML-выгрузка товаров
 
 # API Enter Marketplace
 
-API работает через протокол SOAP 1.1, [WSDL](https://api.enter.ru/marketplace/integration/soap?wsdl) с описанием методов. Обмен данными осуществляется через защищённое соединение (HTTPS).
+API работает через протокол SOAP 1.1, [WSDL](https://tester.api.ent3.ru/marketplace/integration/soap?wsdl) с описанием методов. Обмен данными осуществляется через защищённое соединение (HTTPS).
 
 ## Загрузка товаров
 
